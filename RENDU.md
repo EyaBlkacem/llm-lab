@@ -8,3 +8,16 @@ Le script cherche le nom et la version avec `ollama list`. S'il les trouve, il p
 
 **3. Pourquoi nommer le modèle eps-assistant:v1 ?**
 L'étiquette permet de garder plusieurs versions côte à côte, de savoir laquelle est en service et de revenir à une version précédente.
+
+
+## Évaluation 3 — Partie 9
+
+**1.** Le fichier du modèle pèse environ 2 Go, ce qui ne convient pas à Git. Le dépôt contient sa description (`deploy/modele.env`) : nom, version, emplacement S3, empreinte et prompt système. Le fichier est dans S3.
+
+**2.** L'empreinte vérifie que le fichier téléchargé est exactement celui attendu. S'il est remplacé dans S3, la vérification échoue au prochain téléchargement et le déploiement est annulé. Mais si le modèle est déjà dans Ollama sous le même nom, rien n'est téléchargé ni vérifié.
+
+**3.** L'URL d'envoi est temporaire et limitée à un seul fichier. Des identifiants AWS donneraient un accès bien plus large et pourraient fuiter avec le notebook.
+
+**4.** Le versionnage du bucket conserve l'ancien fichier si l'on écrase ou supprime par erreur un objet au même chemin.
+
+**5.** v1 était déjà dans Ollama : il a suffi de changer la configuration et de redémarrer l'application. Avec 20 versions de 2 Go, le disque de 30 Go serait saturé. Il faudrait garder seulement les dernières sur l'instance (`ollama rm`) et laisser les autres dans S3.
