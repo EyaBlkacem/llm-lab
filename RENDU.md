@@ -21,3 +21,11 @@ L'étiquette permet de garder plusieurs versions côte à côte, de savoir laque
 **4.** Le versionnage du bucket conserve l'ancien fichier si l'on écrase ou supprime par erreur un objet au même chemin.
 
 **5.** v1 était déjà dans Ollama : il a suffi de changer la configuration et de redémarrer l'application. Avec 20 versions de 2 Go, le disque de 30 Go serait saturé. Il faudrait garder seulement les dernières sur l'instance (`ollama rm`) et laisser les autres dans S3.
+
+## Bonus A — Partie 10
+
+**Quel modèle était en service après le dernier commit, et pourquoi ?**
+Le modèle décrit dans `deploy/modele.env` (mon-assistant:v2). Le pipeline relit ce fichier à chaque déploiement et remet ce modèle en service, ce qui annule la bascule directe faite depuis l'instance.
+
+**Pourquoi préfère-t-on la bascule par commit en production ?**
+Le commit laisse une trace (qui, quand, quelle version) et passe par les tests du pipeline. L'état voulu est écrit dans le dépôt, donc il peut être relu et rejoué. La bascule directe n'est pas tracée, et le prochain déploiement peut l'écraser sans prévenir.
