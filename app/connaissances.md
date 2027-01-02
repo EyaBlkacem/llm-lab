@@ -122,12 +122,82 @@ Le site cite parmi les partenaires internationaux CY Tech, l'UTT, l'Université 
 
 ## Chiffres clés
 
-## Événements
-
-L'école organise une session d'examens TEF, TEF Canada, TEFAQ et DFP le 14 novembre 2026, de 8 h à 16 h.
-
 Le site annonce environ 3 000 diplômés, 250 enseignants-chercheurs, 400 projets socioculturels et plus de 40 laboratoires.
 
 ## Inscription
 
 La pré-inscription se fait en ligne sur www.polytecsousse.tn, rubrique « Admission ». Vous indiquez vos coordonnées, votre niveau d'études, votre spécialité, votre établissement et la formation souhaitée, puis vous validez.
+
+## Événements
+
+L'école organise une session d'examens TEF, TEF Canada, TEFAQ et DFP le 14 novembre 2026, de 8 h à 16 h.
+
+## Médina de Sousse - Identité
+
+La médina de Sousse est inscrite au patrimoine mondial de l'UNESCO depuis 1988, sous le numéro 498.
+
+La médina de Sousse a été inscrite selon trois critères culturels : le (iii), le (iv) et le (v).
+
+## Médina de Sousse - Localisation
+
+La médina de Sousse se trouve dans le Sahel tunisien, dans le gouvernorat de Sousse.
+
+## Médina de Sousse - Histoire
+
+Sous les Aghlabides (800-909), Sousse était un important port commercial et militaire.
+
+Sousse faisait partie d'un système de défense de la côte, face aux dangers venant de la mer.
+
+## Médina de Sousse - Monuments
+
+La médina de Sousse comprend notamment le ribat, la casbah, les remparts, la Grande Mosquée et la mosquée Bou Ftata.
+
+## Médina de Sousse - Ribat
+
+Le ribat de Sousse est à la fois un fort et un édifice religieux.
+
+Le ribat de Sousse a été entièrement reconstruit en 821 par l'émir aghlabide Ziyadat Allah Ier ; sa fondation est plus ancienne, du VIIIe siècle.
+
+Le ribat de Sousse a une enceinte rectangulaire flanquée de tours, une seule porte, au sud, et une cour intérieure à deux niveaux.
+
+La cour intérieure du ribat de Sousse est bordée de trente-cinq cellules.
+
+La tour sud-est du ribat de Sousse, ajoutée en 821, servait à la fois de minaret et de vigie ; on pouvait y envoyer des signaux au ribat de Monastir.
+
+L'inscription gravée sur la tour cylindrique du ribat de Sousse porte le nom de Ziyadat Allah Ier et la date de 821.
+
+## Médina de Sousse - Grande Mosquée
+
+La Grande Mosquée de Sousse date de 851 ; elle a été commandée par l'émir aghlabide Abou al-Abbas Mohamed.
+
+La Grande Mosquée de Sousse ressemble à une forteresse, avec sa muraille crénelée, et elle n'a pas de minaret.
+
+La Grande Mosquée de Sousse est située à l'entrée de la médina, tout près du ribat.
+
+## Médina de Sousse - Mosquée Bou Ftata
+
+La mosquée Bou Ftata a été construite entre 838 et 841, avant la Grande Mosquée de Sousse.
+
+La façade de la mosquée Bou Ftata porte des inscriptions en caractères coufiques.
+
+## Médina de Sousse - Urbanisme
+
+La médina de Sousse est conçue sur un plan régulier, avec un axe qui mène de Bab el Khabli au ribat et à l'ancien port.
+
+La médina comprend des habitations juxtaposées, réparties en quartiers séparés par des ruelles sinueuses et des impasses étroites.
+
+## Médina de Sousse - Superficie
+
+Le bien classé de la médina de Sousse couvre 31,68 hectares, avec une zone tampon de 60,99 hectares, soit 92,67 hectares au total.
+
+## Médina de Sousse - Casbah
+
+En 821, Ziyadat Allah Ier a doté Sousse d'une casbah qui englobait le ribat et l'arsenal, entourée de remparts.
+
+## Médina de Sousse - Musée
+
+Le Musée archéologique de Sousse, installé dans la casbah, expose une vaste collection de mosaïques.
+
+## Médina de Sousse - Antiquité
+
+Sousse conserve un vaste réseau de catacombes romaines, datant du IIe au IVe siècle.
